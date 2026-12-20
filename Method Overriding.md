@@ -1,6 +1,9 @@
+Copy and paste this completed version directly into your GitHub `README.md`. Your original AIM and ALGORITHM are preserved.
+
 # 🐟 Method Overriding-Fish and Shark Class Inheritance in Python
 
 ## 🧠 AIM:
+
 To write a Python program that demonstrates class inheritance by creating a parent class `Fish` with a method `type`, and a child class `Shark` that overrides the `type` method.
 
 ## 📋 ALGORITHM:
@@ -15,6 +18,33 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
-## OUTPUT
+```
+class Fish:
+    def type(self):
+        print("fish")
 
-## RESULT
+
+class Shark(Fish):
+    def type(self):
+        print("shark")
+
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+
+for fish in (obj_goldfish, obj_hammerhead):
+    fish.type()
+```
+
+## 📤 OUTPUT
+
+```
+fish
+shark
+```
+
+## ✅ RESULT
+
+Thus, the Python program demonstrating **method overriding using Fish and Shark class inheritance** was successfully executed, and the expected output was obtained.
+
+Add brief polymorphism explanationImprove heading punctuation and consistency
